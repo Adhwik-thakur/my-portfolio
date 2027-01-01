@@ -455,10 +455,17 @@ form .btn2 {
 /* Mobile Responsive (Small Screens) */
 @media only screen and (max-width: 600px) {
     body {
-        background-image: linear-gradient(rgba(10, 15, 28, 0.8), rgba(10, 15, 28, 0.9)), url(images/phone-background.png);
+        background-image: linear-gradient(rgba(10, 15, 28, 0.35), rgba(10, 15, 28, 0.55)), url(images/phone-background.png);
         background-size: cover;
-        background-position: center;
+        background-position: top center;
+        background-repeat: no-repeat;
         background-attachment: scroll;
+    }
+
+    #header {
+        width: 100%;
+        height: auto;
+        min-height: 100vh;
     }
 
     .container {
